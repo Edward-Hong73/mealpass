@@ -1,0 +1,6 @@
+{
+  "name": "MEALPASS",
+  "description": "QR-based meal check-in and real-time counting system for efficient cafeteria management.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
